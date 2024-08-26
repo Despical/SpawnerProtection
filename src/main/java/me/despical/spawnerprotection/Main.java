@@ -68,7 +68,7 @@ public class Main extends JavaPlugin implements Listener {
 		placedSpawners.remove(LocationSerializer.toString(spawner));
 
 		if (decreasedAmount > 0) {
-			scheduleAdd(event.getSpawner());
+			scheduleAdd(spawner);
 		}
 	}
 
