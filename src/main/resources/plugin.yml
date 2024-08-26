@@ -1,0 +1,6 @@
+name: SpawnerProtection
+author: Despical
+version: ${project.version}
+api-version: 1.13
+main: me.despical.spawnerprotection.Main
+depend: [ WildStacker ]
